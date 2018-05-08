@@ -10,12 +10,25 @@ I decided to just create a simple application that gave the user the option to t
 Here are the screen shots of what the app looks like: 
 
 When the user opens it he is greeted with this screen
-![[][https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture1.jpg]
+![](https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture1.jpg)
+
 
 When the user clicks on the mic button they will be prompted to say something:
+![](https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture2.jpg)
 
 
-Once the user says something it will be saved on the text box and saved in the database shown on the bottom. 
+Once the user says something it will be saved on the text box and saved in the database shown on the bottom. Pressing the speak it button will have the app speak it and add it to the database. 
+![](https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture3.jpg)
 
 
-Pressing the speak button will 
+After pressing the speak it button it added the item to the database. 
+![](https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture4.jpg)
+
+
+Clicking the Delete History button takes you to this page.
+![](https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture6.jpg)
+
+
+Where you can tap on an item and delete it from the database. As shown in the following images. 
+![](https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture7.jpg)![](https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture8.jpg)
+
