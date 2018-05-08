@@ -1,6 +1,6 @@
 Welcome to the CS490-MobileLab3 wiki!
 
-For this Lab assignment we had to create an android app that all of the following features:
+For this Lab assignment we had to create an android app that has all the following features:
 1.	Speech To Text
 2.	Text To Speech
 3.	SQLite
