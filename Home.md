@@ -10,7 +10,7 @@ I decided to just create a simple application that gave the user the option to t
 Here are the screen shots of what the app looks like: 
 
 When the user opens it he is greeted with this screen
-
+[[][https://github.com/ocampossoto/CS490-MobileLab3/blob/master/ScreenShots/Picture1.jpg]
 
 When the user clicks on the mic button they will be prompted to say something:
 
